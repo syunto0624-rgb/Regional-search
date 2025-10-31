@@ -1,0 +1,5 @@
+{
+  "name": "地域探検リストメーカー",
+  "description": "地域名と行きたい場所の種類を入力すると、Gemini APIがおすすめの場所をリストアップしてくれるアプリケーションです。",
+  "requestFramePermissions": []
+}
